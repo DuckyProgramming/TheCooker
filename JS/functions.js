@@ -404,4 +404,17 @@ function testFranchise(){
 function icard(name){
     current.cardManager.addCard(findName(name,types.card))
 }
+function outListing(){
+    //note that current.cardManager.outFull() accomplishes the same thing but with more detail
+    print(
+`Main: ${current.cardManager.listing.full[0].length}
+Variant: ${current.cardManager.listing.full[1].length}
+Starter: ${current.cardManager.listing.full[2].length}
+Side: ${current.cardManager.listing.full[3].length}
+Dessert: ${current.cardManager.listing.full[4].length}
+Customer: ${current.cardManager.listing.full[5].length}
+Franchise: ${current.cardManager.listing.full[6].length}
+Total: ${current.cardManager.listing.full.reduce((acc,a)=>acc+a.length,0)}`
+    )
+}
 //dev

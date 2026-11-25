@@ -136,7 +136,7 @@ class entityManager extends manager{
             }
         }
         if(dev.display.length>0){
-            level.wall.push([1,1,'Displayer',0],)
+            level.wall.push([1,1,'Displayer',0])
         }
         for(let a=0,la=level.wall.length;a<la;a++){
             this.grid[level.wall[a][1]][level.wall[a][0]]=1

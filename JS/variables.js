@@ -5925,7 +5925,8 @@ types={
             ],
         },{
             name:'Caramel',
-            holdDist:20,
+            //holdDist:20,
+            holdDist:18,
             holdDir:0,
             component:true,
             trashable:true,
@@ -8478,6 +8479,7 @@ types={
             component:true,
             trashable:true,
             process:[
+                [10,180,'Uncut Stroopwafel'],
                 [0,'Tin','Batter Tin'],
                 [0,'Donut Tray','Batter Donut Tray'],
             ],
@@ -13044,6 +13046,33 @@ types={
                 [5,'Trash','Plate'],
                 [7,180,'Dirty Plate'],
             ],
+        },{
+            name:'Uncut Stroopwafel',
+            holdDist:18,
+            holdDir:0,
+            component:true,
+            trashable:true,
+            process:[
+                [2,15,'Cut Stroopwafel'],
+            ],
+        },{
+            name:'Cut Stroopwafel',
+            holdDist:18,
+            holdDir:0,
+            component:true,
+            trashable:true,
+            process:[
+                [0,'Caramel','Stroopwafel'],
+            ],
+        },{
+            name:'Stroopwafel',
+            holdDist:18,
+            holdDir:0,
+            component:true,
+            trashable:true,
+            process:[
+                [7,180,''],
+            ],
         },
         //mark
     ],dish:[
@@ -13627,6 +13656,15 @@ types={
                 ['Plated Moffle',6],
             ],
             desc:'Mix rice to make rice flour.\nAdd to pot with water and cook.\nPortion, roll to solidify, and add to use to make waffle.',
+        },{
+            name:'Stroopwafel',
+            group:'Stroopwafel',
+            list:3,
+            value:'4',
+            obj:[
+                ['Stroopwafel',4],
+            ],
+            desc:'Add milk to waffle batter before adding to waffle iron.\nHeat sugar to make caramel.\nCut the stroopwafel, then add the caramel.',
         },
 
         {
@@ -14893,7 +14931,7 @@ types={
             desc:'Adds chili as a hot dog topping',
         },
         
-        {
+        /*{
             name:'Butter Waffles',
             dish:['Butter Waffle'],
             list:1,
@@ -14913,6 +14951,16 @@ types={
             mutex:[],
             wall:['Cherries'],
             desc:'Adds cherry sauce as a waffle topping',
+        },*/{
+            name:'Waffle Toppings',
+            dish:['Butter Waffle','Cherry Waffle'],
+            list:1,
+            rate:[0,'+1'],
+            customerMult:1,
+            prereq:['Waffles'],
+            mutex:[],
+            wall:['Butter','Cherries'],
+            desc:'Adds butter and cherry sauce as waffle toppings',
         },{
             name:'Moffles',
             dish:['Moffle'],
@@ -14922,6 +14970,16 @@ types={
             prereq:['Waffles'],
             mutex:[],
             wall:['Rice','Pots','Starter Hob'],
+            desc:'Waffles, but made out of rice',
+        },{
+            name:'Stroopwafels',
+            dish:['Stroopwafel'],
+            list:1,
+            rate:[2,'6'],
+            customerMult:1,
+            prereq:['Waffles'],
+            mutex:[],
+            wall:['Milk','Starter Hob'],
             desc:'Waffles, but made out of rice',
         },
         
@@ -15875,9 +15933,9 @@ types={
     },
 }
 dev={
-    bound:false,customerMult:1,overlap:true,first:false,emergencyKey:false,zeroKey:false,
+    bound:false,customerMult:1,overlap:true,first:true,emergencyKey:false,zeroKey:false,
     test:[],
     display:[
-        //...types.item.slice(types.item.findIndex(item=>item.name=='Garlic Nut Roast')).map(item=>item.name)
+        //...types.item.slice(types.item.findIndex(item=>item.name=='Uncut Stroopwafel')).map(item=>item.name)
     ]
 }

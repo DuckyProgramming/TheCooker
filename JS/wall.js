@@ -2958,7 +2958,7 @@ class wall extends partisan{
                                             break
                                             case 'Waffle Iron':
                                                 if(obj.cycle==0){
-                                                    if(obj.item==-1&&(this.item.name=='Batter'||this.item.name=='Chopped Potato'||this.item.name=='Mochi')){
+                                                    if(obj.item==-1&&(this.item.name=='Batter'||this.item.name=='Chopped Potato'||this.item.name=='Mochi'||this.item.name=='Milk Batter')){
                                                         this.anim++
                                                         if(this.anim>=48){
                                                             this.anim=0
@@ -3801,14 +3801,14 @@ class wall extends partisan{
                                     break
                                     case 'Waffle Iron':
                                         if(obj.cycle==0){
-                                            if(this.item==-1&&obj.item!=-1&&obj.item.name!='Batter'&&obj.item.name!='Chopped Potato'&&obj.item.name!='Mochi'){
+                                            if(this.item==-1&&obj.item!=-1&&obj.item.name!='Batter'&&obj.item.name!='Chopped Potato'&&obj.item.name!='Mochi'&&obj.item.name!='Milk Batter'){
                                                 this.activating++
                                                 if(this.activating>12){
                                                     this.activating=0
                                                     this.anim=0
                                                     obj.grabEffect(this)
                                                 }
-                                            }else if(this.item!=-1&&obj.item==-1&&(this.item.name=='Batter'||this.item.name=='Chopped Potato'||this.item.name=='Mochi')){
+                                            }else if(this.item!=-1&&obj.item==-1&&(this.item.name=='Batter'||this.item.name=='Chopped Potato'||this.item.name=='Mochi'||this.item.name=='Milk Batter')){
                                                 this.anim++
                                                 if(this.anim>=96){
                                                     this.anim=48
@@ -4868,7 +4868,7 @@ class wall extends partisan{
                                             this.item=-1
                                             return true
                                         }
-                                    }else if(this.item==-1&&(player.item.name=='Batter'||player.item.name=='Chopped Potato'||player.item.name=='Mochi')){
+                                    }else if(this.item==-1&&(player.item.name=='Batter'||player.item.name=='Chopped Potato'||player.item.name=='Mochi'||player.item.name=='Milk Batter')){
                                         this.item=player.item
                                         player.item=-1
                                         return true
