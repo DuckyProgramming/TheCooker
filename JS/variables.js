@@ -14429,7 +14429,7 @@ types={
             mutex:[],
             wall:['Nuts','Onions','Oven','Starter Sink','Starter Plates'],
             desc:'Adds nut roast as a main dish',
-        },{
+        },/*{
             name:'Hot Dogs',
             dish:['Hot Dog','Ketchup'],
             list:0,
@@ -14439,6 +14439,16 @@ types={
             mutex:[],
             wall:['Starter Hob','Starter Hob','Hot Dog Buns','Hot Dogs','Ketchup','Starter Sink','Starter Plates'],
             desc:'Adds hot dogs as a main dish and ketchup as a condiment',
+        },*/{
+            name:'Hot Dogs',
+            dish:['Hot Dog','Ketchup','Mustard'],
+            list:0,
+            rate:[2,'5'],
+            customerMult:[1.25,1],
+            prereq:[],
+            mutex:[],
+            wall:['Starter Hob','Starter Hob','Hot Dog Buns','Hot Dogs','Ketchup','Mustard','Starter Sink','Starter Plates'],
+            desc:'Adds hot dogs as a main dish and ketchup and mustard as condiments',
         },{
             name:'Waffles',
             dish:['Waffle'],
@@ -14899,7 +14909,7 @@ types={
             desc:'Adds stuffing as a nut roast topping',
         },
         
-        {
+        /*{
             name:'Mustard',
             dish:['Mustard'],
             list:1,
@@ -14909,7 +14919,7 @@ types={
             mutex:[],
             wall:['Mustard'],
             desc:'Adds mustard as a hot dog condiment',
-        },{
+        },*/{
             name:'Cheese Hot Dogs',
             dish:['Cheese Hot Dog'],
             list:1,
@@ -14931,7 +14941,7 @@ types={
             desc:'Adds chili as a hot dog topping',
         },
         
-        /*{
+        {
             name:'Butter Waffles',
             dish:['Butter Waffle'],
             list:1,
@@ -14951,7 +14961,7 @@ types={
             mutex:[],
             wall:['Cherries'],
             desc:'Adds cherry sauce as a waffle topping',
-        },*/{
+        },/*{
             name:'Waffle Toppings',
             dish:['Butter Waffle','Cherry Waffle'],
             list:1,
@@ -14961,12 +14971,12 @@ types={
             mutex:[],
             wall:['Butter','Cherries'],
             desc:'Adds butter and cherry sauce as waffle toppings',
-        },{
+        },*/{
             name:'Moffles',
             dish:['Moffle'],
             list:1,
             rate:[2,'6'],
-            customerMult:1,
+            customerMult:0.8,
             prereq:['Waffles'],
             mutex:[],
             wall:['Rice','Pots','Starter Hob'],
@@ -14975,12 +14985,12 @@ types={
             name:'Stroopwafels',
             dish:['Stroopwafel'],
             list:1,
-            rate:[2,'6'],
-            customerMult:1,
+            rate:[2,'4'],
+            customerMult:0.8,
             prereq:['Waffles'],
             mutex:[],
             wall:['Milk','Starter Hob'],
-            desc:'Waffles, but made out of rice',
+            desc:'Waffle cookies with caramel in them.',
         },
         
         {
