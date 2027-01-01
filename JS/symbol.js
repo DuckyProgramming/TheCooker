@@ -6075,23 +6075,31 @@ function displayItem(layer,x,y,name,portions,direction,size,fade){
         case 'Raw Croissant':
             layer.stroke(220,220,160,fade)
             for(let a=0,la=6;a<la;a++){
+                let dir=10+a*20-(a==5?2:0)
                 layer.strokeWeight(4-a*0.25-(a==0?0.2:0))
-                layer.line(3-lcos(a*20+10)*(4+a*0.5),-lsin(a*20+10)*(4+a*0.5),3-lcos(a*20+10)*(10-a*0.6),-lsin(a*20+10)*(10-a*0.6))
-                layer.line(3-lcos(a*20+10)*(4+a*0.5),lsin(a*20+10)*(4+a*0.5),3-lcos(a*20+10)*(10-a*0.6),lsin(a*20+10)*(10-a*0.6))
+                layer.line(3-lcos(dir)*(4+a*0.5),-lsin(dir)*(4+a*0.5),3-lcos(dir)*(10-a*0.6),-lsin(dir)*(10-a*0.6))
+                layer.line(3-lcos(dir)*(4+a*0.5),lsin(dir)*(4+a*0.5),3-lcos(dir)*(10-a*0.6),lsin(dir)*(10-a*0.6))
             }
         break
         case 'Croissant':
             layer.stroke(180,120,0,fade)
             for(let a=0,la=6;a<la;a++){
+                let dir=10+a*20-(a==5?2:0)
                 layer.strokeWeight(4-a*0.25-(a==0?0.2:0))
-                layer.line(3-lcos(a*20+10)*(4+a*0.5),-lsin(a*20+10)*(4+a*0.5),3-lcos(a*20+10)*(10-a*0.6),-lsin(a*20+10)*(10-a*0.6))
-                layer.line(3-lcos(a*20+10)*(4+a*0.5),lsin(a*20+10)*(4+a*0.5),3-lcos(a*20+10)*(10-a*0.6),lsin(a*20+10)*(10-a*0.6))
+                layer.line(3-lcos(dir)*(4+a*0.5),-lsin(dir)*(4+a*0.5),3-lcos(dir)*(10-a*0.6),-lsin(dir)*(10-a*0.6))
+                layer.line(3-lcos(dir)*(4+a*0.5),lsin(dir)*(4+a*0.5),3-lcos(dir)*(10-a*0.6),lsin(dir)*(10-a*0.6))
             }
             layer.stroke(220,160,40,fade)
             for(let a=0,la=6;a<la;a++){
+                let dir=10+a*20-(a==5?2:0)
                 layer.strokeWeight(3.5-a*0.25-(a==0?0.2:0))
-                layer.line(3-lcos(a*20+10)*(4.5+a*0.5),-lsin(a*20+10)*(4.5+a*0.5),3-lcos(a*20+10)*(9.5-a*0.6),-lsin(a*20+10)*(9.5-a*0.6))
-                layer.line(3-lcos(a*20+10)*(4.5+a*0.5),lsin(a*20+10)*(4.5+a*0.5),3-lcos(a*20+10)*(9.5-a*0.6),lsin(a*20+10)*(9.5-a*0.6))
+                if(a==5){
+                    layer.point(3-lcos(dir)*(4.5+2.5/1.1),-lsin(dir)*(4.5+2.5/1.1))
+                    layer.point(3-lcos(dir)*(4.5+2.5/1.1),lsin(dir)*(4.5+2.5/1.1))
+                }else{
+                    layer.line(3-lcos(dir)*(4.5+a*0.5),-lsin(dir)*(4.5+a*0.5),3-lcos(dir)*(9.5-a*0.6),-lsin(dir)*(9.5-a*0.6))
+                    layer.line(3-lcos(dir)*(4.5+a*0.5),lsin(dir)*(4.5+a*0.5),3-lcos(dir)*(9.5-a*0.6),lsin(dir)*(9.5-a*0.6))
+                }
             }
         break
         case 'Lettuce Dough':

@@ -1,5 +1,6 @@
 function setup(){
-    createCanvas(windowWidth-50,windowHeight-50)
+    //createCanvas(windowWidth-50,windowHeight-50)
+    createCanvas(windowWidth,windowHeight)
     setupGraphics()
     current=new operation(graphics.main)
     if(dev.test.length>0){
@@ -10,5 +11,6 @@ function setup(){
     }
 }
 function windowResized(){
-    resizeCanvas(windowWidth-50,windowHeight-50)
+    //resizeCanvas(windowWidth-50,windowHeight-50)
+    resizeCanvas(windowWidth,windowHeight)
 }
